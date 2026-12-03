@@ -31,4 +31,4 @@ Este roteiro registra prioridades, não compromissos de prazo ou funcionalidades
 
 Um módulo para sinais completos deve ser planejado separadamente. Exigirá dados e avaliação que contemplem expressões faciais, uso do espaço, contexto e gramática de Libras. Não é uma consequência automática do reconhecimento do alfabeto.
 
-Os critérios e o desenho de avaliação estão no [plano de piloto](PRODUTO-E-PILOTO.md).
+O desenho de avaliação deve ser definido com os participantes e instrutores antes de iniciar um piloto.

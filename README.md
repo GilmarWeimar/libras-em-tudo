@@ -27,7 +27,6 @@ Aplicação web para reconhecer letras isoladas do alfabeto manual de Libras usa
 - [História e origem](docs/HISTORIA.md)
 - [Próximos passos](docs/ROADMAP.md)
 - [Como contribuir](CONTRIBUTING.md)
-- [Diagnóstico e plano de piloto](docs/PRODUTO-E-PILOTO.md)
 
 ## Situação da licença
 
@@ -52,7 +51,7 @@ A licença do código ainda não foi definida. Não há, neste repositório, uma
 
 ## Revisão para pré-piloto
 
-Veja [diagnóstico, proposta comercial e plano de validação](docs/PRODUTO-E-PILOTO.md).
+As prioridades de evolução e validação estão no [roadmap](docs/ROADMAP.md).
 
 - Aba **Piloto**: registro manual de tentativas e negativos, concordância, rejeição, matriz de confusão no JSON. Sem imagens ou nomes no relatório. Os resultados ficam apenas na memória desta aba; exporte antes de recarregar. Uma mudança de base bloqueia novas tentativas até iniciar outra sessão.
 - Primeiros passos, informação sobre dados locais, remoção de calibração, limites de importação, alerta de armazenamento cheio e proteção contra sobrescrever dados corrompidos.

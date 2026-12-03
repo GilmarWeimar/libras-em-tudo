@@ -5,3 +5,7 @@ dist/
 .env.*
 !.env.example
 *.local
+
+# Planejamento interno e prévia antiga, mantidos apenas localmente
+docs/PRODUTO-E-PILOTO.md
+docs/piloto-preview.png
